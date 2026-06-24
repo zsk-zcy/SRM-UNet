@@ -1,0 +1,41 @@
+# PyTorch CUDA 12.8 stable wheel source
+--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.tuna.tsinghua.edu.cn/simple
+--trusted-host pypi.tuna.tsinghua.edu.cn
+
+# Core deep learning stack
+torch
+torchvision
+
+# Model/backbone utilities
+timm==1.0.22
+segmentation-models-pytorch==0.5.0
+einops==0.8.2
+torchinfo==1.8.0
+torchsummary==1.5.1
+
+# Data processing and augmentation
+albumentations==2.0.8
+opencv-python-headless==4.12.0.88
+pillow==12.1.0
+scikit-image==0.25.0
+kornia==0.8.1
+
+# Scientific computing and metrics
+numpy==2.4.2
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.6.1
+imbalanced-learn==0.10.0
+shapely==2.1.2
+
+# Visualization and analysis
+matplotlib==3.10.3
+seaborn==0.13.2
+grad-cam==1.5.0
+ttach==0.0.3
+
+# Config, logs, progress, export
+PyYAML==6.0.3
+tqdm==4.67.1
+xlsxwriter==3.2.3
