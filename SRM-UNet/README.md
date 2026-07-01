@@ -46,31 +46,13 @@ SRM-UNet/
 
 ## Dataset Download
 
-The datasets used in this study are publicly available and should be downloaded from their official websites. This repository does **not** redistribute the original images or masks.
+The datasets used in this study are publicly available and should be downloaded from their official websites. This repository does **not** redistribute the original images or masks. In the paper, the datasets were used according to their official dataset settings, without additional random splitting.
 
 | Dataset | Official website |
 |---|---|
 | ISIC2017 | https://challenge.isic-archive.com/landing/2017/ |
 | ISIC2018 | https://challenge.isic-archive.com/landing/2018/ |
 | PH2 | https://www.fc.up.pt/addi/ph2%20database.html |
-
-## Dataset Format
-
-Please organize images and masks as paired folders:
-
-```text
-dataset/
-├── imgs/
-│   ├── train/
-│   ├── val/
-│   └── test/
-└── mask/
-    ├── train/
-    ├── val/
-    └── test/
-```
-
-The image and mask filenames should correspond to each other. To reproduce the paper results, please use the same dataset organization and split setting as described in the manuscript. If no official split is provided, the code can randomly split the dataset according to `val_split` and `test_split`.
 
 ## Preprocessing and Data Augmentation
 
